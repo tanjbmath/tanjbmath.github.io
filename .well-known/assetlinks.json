@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lumvee.epochs.twa.test",
+      "sha256_cert_fingerprints": [
+        "0C:C0:0C:64:13:29:35:AD:34:82:48:91:8C:BF:F3:B6:A6:3E:39:13:82:12:7B:D0:62:C4:9D:66:56:10:47:28"
+      ]
+    }
+  }
+]
